@@ -86,6 +86,17 @@ jobs:
           if-no-files-found: ignore
           retention-days: 14
 
+      - name: Upload generated archive
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: tracker-output-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            主题和论文追踪/主题和论文追踪.html
+            主题和论文追踪/日报
+          if-no-files-found: ignore
+          retention-days: 30
+
       - name: Fail when DSH errored
         if: steps.run.outputs.exit_code != '0'
         run: |
