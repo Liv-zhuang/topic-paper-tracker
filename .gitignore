@@ -1,0 +1,4 @@
+.env
+node_modules/
+dsh-run.out
+dsh-run.err
