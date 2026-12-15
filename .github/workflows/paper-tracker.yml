@@ -43,7 +43,7 @@ jobs:
         id: run
         timeout-minutes: 300
         env:
-          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          DEEPSEEK_API_KEY: ${{ secrets.DPSK }}
           DSH_TELEMETRY_DISABLED: '1'
         run: |
           set +e

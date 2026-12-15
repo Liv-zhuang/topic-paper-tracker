@@ -15,7 +15,7 @@
 主题和论文追踪/日报/YYYY-MM-DD.md       # 每次运行后生成
 ```
 
-工作流做的事：安装 Node 24.22.3 → `npm install -g @deepseek-ai/dsh@0.3.0-rc.2` → 用 headless 模式运行 DSH agent（模型 deepseek-flash，API Key 来自仓库 Secret `DEEPSEEK_API_KEY`）→ 提交更新后的文件回仓库 → 上传运行日志 artifact 供排查。
+工作流做的事：安装 Node 24.22.3 → `npm install -g @deepseek-ai/dsh@0.3.0-rc.2` → 用 headless 模式运行 DSH agent（模型 deepseek-flash，API Key 来自仓库 Secret `DPSK`）→ 提交更新后的文件回仓库 → 上传运行日志 artifact 供排查。
 
 ## 开始前你需要准备
 
@@ -45,10 +45,10 @@ gh repo create topic-paper-tracker --public --source=. --remote=origin --push
 
 仓库页面 → **Settings → Secrets and variables → Actions → New repository secret**：
 
-- Name：`DEEPSEEK_API_KEY`
+- Name：`DPSK`
 - Secret：粘贴你的 DeepSeek API Key
 
-或者用命令行（会交互式提示你粘贴）：`gh secret set DEEPSEEK_API_KEY`
+或者用命令行（会交互式提示你粘贴）：`gh secret set DPSK`
 
 ### 3. 启用并手动测试一次
 
